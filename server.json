@@ -5,10 +5,10 @@
   "description": "Find retired API calls and AI models in code, with shutdown dates and replacements.",
   "websiteUrl": "https://diffkind.com",
   "repository": {
-    "url": "https://github.com/CodenRust/diffkind-mcp",
+    "url": "https://github.com/Diffkind-AI/diffkind-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
