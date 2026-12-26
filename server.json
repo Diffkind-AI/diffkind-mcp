@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.diffkind/diffkind",
+  "title": "Diffkind",
+  "description": "Find retired API calls and AI models in code, with shutdown dates and replacements.",
+  "websiteUrl": "https://diffkind.com",
+  "repository": {
+    "url": "https://github.com/CodenRust/diffkind-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.diffkind.com/public"
+    }
+  ]
+}
